@@ -15,10 +15,13 @@ Bead example image is available from examples folder under "hologram_example.tif
 5.b) "Run Auto" - "Upper Limit" and "Noise Level" can be used to control thresholding process.
 6. Once complete, the program will display 6 figures showing the phase and intensity of the image. This can be saved and manipulated as desired.
 
+## Live preview for Blackfly Camera
+
+1. Click **Start Preview** to initiate camera.
+2. Click **Live Recon**.
+3. In the new window, click and drag to select **region of interest**.
+4. In the new window, click and drag to select the **first order**.
+
 ## System Settings (IMPORTANT for quantitative volume measurements)
 
 For quantitative volume from phase, the settings at the bottom of "Processing" must be correctly entered based off your optical setup.
-
-
-
-
