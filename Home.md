@@ -22,6 +22,13 @@ Bead example image is available from examples folder under "hologram_example.tif
 3. In the new window, click and drag to select **region of interest**.
 4. In the new window, click and drag to select the **first order**.
 
+## FFT Region Selection
+
+Click and drag to select the area on the right side of the FFT, as shown in image below:
+
+![FFT Image Selection](https://github.com/PurelyWhite/DHM_MATLAB_ANUAOLAB/blob/master/wiki/blob/fft_select.PNG)
+
+
 ## System Settings (IMPORTANT for quantitative volume measurements)
 
 For quantitative volume from phase, the settings at the bottom of "Processing" must be correctly entered based off your optical setup.
